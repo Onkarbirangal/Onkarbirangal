@@ -1,4 +1,4 @@
-h1 align="center">Onkar Ravindra Birangal</h1><p align="center">
+<h1 align="center">Onkar Ravindra Birangal</h1><p align="center">
   <strong>Python & Django Developer | REST API Development | Full-Stack Developer</strong>
 </p><p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Python+%26+Django+Developer;Backend+%26+REST+API+Development;Full-Stack+Developer+%7C+MERN+Stack;SQL+%7C+Database+Development;Exploring+Data+Analytics+%26+AI" alt="Developer role typing animation" />
