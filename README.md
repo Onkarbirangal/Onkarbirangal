@@ -102,20 +102,25 @@ I build projects to apply software development concepts across backend engineeri
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:06B6D4&height=3" alt="Purple and cyan section divider" />
 
+
 ## GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Onkarbirangal&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="170" alt="GitHub account statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Onkarbirangal&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" height="170" alt="Most-used languages in public repositories" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Onkarbirangal&theme=tokyonight&hide_border=true" width="75%" alt="GitHub contribution streak" />
-</p>
+<img src="https://streak-stats.demolab.com?user=Onkarbirangal&theme=tokyonight&hide_border=true" width="80%" alt="GitHub contribution streak" />
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Onkarbirangal&theme=tokyo-night&hide_border=true&area=true" width="98%" alt="GitHub contribution activity graph" />
-</p>
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Onkarbirangal&theme=tokyonight" width="100%" alt="GitHub profile summary" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Onkarbirangal&theme=tokyonight" width="49%" alt="Repository languages" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Onkarbirangal&theme=tokyonight" width="49%" alt="Most used commit languages" />
+
+</div>
+
 
 <sub>Statistics and activity charts are provided by external services and may occasionally be unavailable or rate-limited. GitHub remains the source of truth for repository and contribution data.</sub>
 
